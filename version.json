@@ -3,14 +3,15 @@
   "name": "模组管家",
   "updated": "2026-12-13",
   "latest": {
-    "versionCode": 16,
-    "versionName": "1.14.00",
+    "versionCode": 17,
+    "versionName": "1.15.00",
     "date": "2026-12-13",
     "sizeMB": 6.5,
-    "url": "https://aka.doubaocdn.com/s/LZYWgG61CU",
-    "notes": "修好 N 网文件列表读不出来：接口返回的是对象，之前按数组解，一律判失败。"
+    "url": "https://aka.doubaocdn.com/s/UxxGvyzVng",
+    "notes": "点下载会有进度了，没选 Mods 目录先带你去选；更新改问自己的官网，不再只靠镜像。"
   },
   "history": [
+    { "versionCode": 16, "versionName": "1.14.00", "url": "https://aka.doubaocdn.com/s/LZYWgG61CU" },
     { "versionCode": 15, "versionName": "1.13.00", "url": "https://aka.doubaocdn.com/s/MgCjwPIZs0" },
     { "versionCode": 14, "versionName": "1.12.00", "url": "https://aka.doubaocdn.com/s/uOQtTYGWZ6" },
     { "versionCode": 13, "versionName": "1.11.00", "url": "https://aka.doubaocdn.com/s/YOkU8W3xTf" },
