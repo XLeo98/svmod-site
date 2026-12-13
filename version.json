@@ -3,30 +3,104 @@
   "name": "模组管家",
   "updated": "2026-12-13",
   "latest": {
-    "versionCode": 18,
-    "versionName": "1.16.00",
+    "versionCode": 19,
+    "versionName": "1.17.00",
     "date": "2026-12-13",
     "sizeMB": 6.5,
-    "url": "https://aka.doubaocdn.com/s/JnhhtDgMQp",
-    "notes": "换下载地址这一步交给网页发，绕开 N 网对第三方请求的拦截；还不行就直接说卡在哪。"
+    "url": "https://aka.doubaocdn.com/s/SepOqoRqIm",
+    "notes": "点下载直接在应用内打开该文件页面，点一次「慢速下载」就自动装进 Mods。"
   },
   "history": [
-    { "versionCode": 17, "versionName": "1.15.00", "url": "https://aka.doubaocdn.com/s/UxxGvyzVng" },
-    { "versionCode": 16, "versionName": "1.14.00", "url": "https://aka.doubaocdn.com/s/LZYWgG61CU" },
-    { "versionCode": 15, "versionName": "1.13.00", "url": "https://aka.doubaocdn.com/s/MgCjwPIZs0" },
-    { "versionCode": 14, "versionName": "1.12.00", "url": "https://aka.doubaocdn.com/s/uOQtTYGWZ6" },
-    { "versionCode": 13, "versionName": "1.11.00", "url": "https://aka.doubaocdn.com/s/YOkU8W3xTf" },
-    { "versionCode": 12, "versionName": "1.10.01", "url": "https://aka.doubaocdn.com/s/GsqOHZhJyx" },
-    { "versionCode": 11, "versionName": "1.10.00", "url": "https://aka.doubaocdn.com/s/5VewI8CeUE" },
-    { "versionCode": 10, "versionName": "1.09.00", "url": "https://aka.doubaocdn.com/s/wOikS4ARGq" },
-    { "versionCode": 9, "versionName": "1.08.00", "url": "https://aka.doubaocdn.com/s/a7FYD7QBAG" },
-    { "versionCode": 8, "versionName": "1.07.00", "url": "https://aka.doubaocdn.com/s/vc8Kxf8HIv" },
-    { "versionCode": 7, "versionName": "1.06.00", "url": "https://aka.doubaocdn.com/s/muqSvSB51h" },
-    { "versionCode": 6, "versionName": "1.05.00", "url": "https://aka.doubaocdn.com/s/CNSGwLVP8w" },
-    { "versionCode": 5, "versionName": "1.04.00", "url": "https://aka.doubaocdn.com/s/eckZO3TjVB" },
-    { "versionCode": 4, "versionName": "1.03.00", "url": "https://aka.doubaocdn.com/s/IXrn2D5f3v" },
-    { "versionCode": 3, "versionName": "1.02.00", "url": "https://aka.doubaocdn.com/s/AU8VJUR2BO" },
-    { "versionCode": 2, "versionName": "1.01.00", "url": "https://aka.doubaocdn.com/s/rkWhaNzNLy" },
-    { "versionCode": 1, "versionName": "1.00.00", "url": "https://aka.doubaocdn.com/s/PKCqVDyPzX" }
+    {
+      "versionCode": 18,
+      "versionName": "1.16.00",
+      "url": "https://aka.doubaocdn.com/s/JnhhtDgMQp",
+      "notes": "换下载地址这一步交给网页发，绕开 N 网对第三方请求的拦截；还不行就直接说卡在哪。"
+    },
+    {
+      "versionCode": 17,
+      "versionName": "1.15.00",
+      "url": "https://aka.doubaocdn.com/s/UxxGvyzVng"
+    },
+    {
+      "versionCode": 16,
+      "versionName": "1.14.00",
+      "url": "https://aka.doubaocdn.com/s/LZYWgG61CU"
+    },
+    {
+      "versionCode": 15,
+      "versionName": "1.13.00",
+      "url": "https://aka.doubaocdn.com/s/MgCjwPIZs0"
+    },
+    {
+      "versionCode": 14,
+      "versionName": "1.12.00",
+      "url": "https://aka.doubaocdn.com/s/uOQtTYGWZ6"
+    },
+    {
+      "versionCode": 13,
+      "versionName": "1.11.00",
+      "url": "https://aka.doubaocdn.com/s/YOkU8W3xTf"
+    },
+    {
+      "versionCode": 12,
+      "versionName": "1.10.01",
+      "url": "https://aka.doubaocdn.com/s/GsqOHZhJyx"
+    },
+    {
+      "versionCode": 11,
+      "versionName": "1.10.00",
+      "url": "https://aka.doubaocdn.com/s/5VewI8CeUE"
+    },
+    {
+      "versionCode": 10,
+      "versionName": "1.09.00",
+      "url": "https://aka.doubaocdn.com/s/wOikS4ARGq"
+    },
+    {
+      "versionCode": 9,
+      "versionName": "1.08.00",
+      "url": "https://aka.doubaocdn.com/s/a7FYD7QBAG"
+    },
+    {
+      "versionCode": 8,
+      "versionName": "1.07.00",
+      "url": "https://aka.doubaocdn.com/s/vc8Kxf8HIv"
+    },
+    {
+      "versionCode": 7,
+      "versionName": "1.06.00",
+      "url": "https://aka.doubaocdn.com/s/muqSvSB51h"
+    },
+    {
+      "versionCode": 6,
+      "versionName": "1.05.00",
+      "url": "https://aka.doubaocdn.com/s/CNSGwLVP8w"
+    },
+    {
+      "versionCode": 5,
+      "versionName": "1.04.00",
+      "url": "https://aka.doubaocdn.com/s/eckZO3TjVB"
+    },
+    {
+      "versionCode": 4,
+      "versionName": "1.03.00",
+      "url": "https://aka.doubaocdn.com/s/IXrn2D5f3v"
+    },
+    {
+      "versionCode": 3,
+      "versionName": "1.02.00",
+      "url": "https://aka.doubaocdn.com/s/AU8VJUR2BO"
+    },
+    {
+      "versionCode": 2,
+      "versionName": "1.01.00",
+      "url": "https://aka.doubaocdn.com/s/rkWhaNzNLy"
+    },
+    {
+      "versionCode": 1,
+      "versionName": "1.00.00",
+      "url": "https://aka.doubaocdn.com/s/PKCqVDyPzX"
+    }
   ]
 }
