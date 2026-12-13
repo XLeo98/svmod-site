@@ -3,14 +3,15 @@
   "name": "模组管家",
   "updated": "2026-12-13",
   "latest": {
-    "versionCode": 17,
-    "versionName": "1.15.00",
+    "versionCode": 18,
+    "versionName": "1.16.00",
     "date": "2026-12-13",
     "sizeMB": 6.5,
-    "url": "https://aka.doubaocdn.com/s/UxxGvyzVng",
-    "notes": "点下载会有进度了，没选 Mods 目录先带你去选；更新改问自己的官网，不再只靠镜像。"
+    "url": "https://aka.doubaocdn.com/s/JnhhtDgMQp",
+    "notes": "换下载地址这一步交给网页发，绕开 N 网对第三方请求的拦截；还不行就直接说卡在哪。"
   },
   "history": [
+    { "versionCode": 17, "versionName": "1.15.00", "url": "https://aka.doubaocdn.com/s/UxxGvyzVng" },
     { "versionCode": 16, "versionName": "1.14.00", "url": "https://aka.doubaocdn.com/s/LZYWgG61CU" },
     { "versionCode": 15, "versionName": "1.13.00", "url": "https://aka.doubaocdn.com/s/MgCjwPIZs0" },
     { "versionCode": 14, "versionName": "1.12.00", "url": "https://aka.doubaocdn.com/s/uOQtTYGWZ6" },
