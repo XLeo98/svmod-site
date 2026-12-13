@@ -3,14 +3,20 @@
   "name": "模组管家",
   "updated": "2026-12-13",
   "latest": {
-    "versionCode": 19,
-    "versionName": "1.17.00",
+    "versionCode": 20,
+    "versionName": "1.18.00",
     "date": "2026-12-13",
     "sizeMB": 6.5,
-    "url": "https://aka.doubaocdn.com/s/SepOqoRqIm",
-    "notes": "点下载直接在应用内打开该文件页面，点一次「慢速下载」就自动装进 Mods。"
+    "url": "https://aka.doubaocdn.com/s/5QUil5U0zt",
+    "notes": "多选一堆模组排成队，连点慢速下载就一个个装好；单个装不受影响。"
   },
   "history": [
+    {
+      "versionCode": 19,
+      "versionName": "1.17.00",
+      "url": "https://aka.doubaocdn.com/s/SepOqoRqIm",
+      "notes": "点下载直接在应用内打开该文件页面，点一次「慢速下载」就自动装进 Mods。"
+    },
     {
       "versionCode": 18,
       "versionName": "1.16.00",
