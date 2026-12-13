@@ -3,19 +3,25 @@
   "name": "模组管家",
   "updated": "2026-12-13",
   "latest": {
-    "versionCode": 21,
-    "versionName": "1.18.01",
+    "versionCode": 22,
+    "versionName": "2.00.00",
     "date": "2026-12-13",
     "sizeMB": 6.5,
-    "url": "https://aka.doubaocdn.com/s/crTDzV0DzV",
-    "notes": "选目录页只说这一层有几个文件夹、几个真是模组，不再把缓存目录当成模组数；另加自动找一遍。"
+    "url": "https://aka.doubaocdn.com/s/tPAUHqVeV8",
+    "notes": "浏览改用 N 网的 GraphQL：列表带分类、作者、更新时间，可按下载/好评/更新/发布排序，搜索和翻页都在应用内。"
   },
   "history": [
+    {
+      "versionCode": 21,
+      "versionName": "1.18.01",
+      "url": "https://aka.doubaocdn.com/s/crTDzV0DzV",
+      "notes": "选目录页只说这一层有几个文件夹、几个真是模组；另加自动找一遍。"
+    },
     {
       "versionCode": 20,
       "versionName": "1.18.00",
       "url": "https://aka.doubaocdn.com/s/5QUil5U0zt",
-      "notes": "多选一堆模组排成队，连点慢速下载就一个个装好；单个装不受影响。"
+      "notes": "多选一堆模组排成队，连点慢速下载就一个个装好。"
     },
     {
       "versionCode": 19,
@@ -108,11 +114,6 @@
       "versionCode": 2,
       "versionName": "1.01.00",
       "url": "https://aka.doubaocdn.com/s/rkWhaNzNLy"
-    },
-    {
-      "versionCode": 1,
-      "versionName": "1.00.00",
-      "url": "https://aka.doubaocdn.com/s/PKCqVDyPzX"
     }
   ]
 }
